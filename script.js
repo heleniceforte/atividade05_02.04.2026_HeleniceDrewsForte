@@ -1,10 +1,11 @@
-let pontos = 0
-    function ganhar(){
-        pontos = pontos + 10
-        document.getElementById("pontos").innerHTML = pontos
+let xp = 0;
+
+function ganharXP(){
+    xp += 10;
+    document.getElementById("pontos").innerText = "XP: " + xp;
 }
 
-function perder(){
-    pontos = pontos - 5
-    document.getElementById("pontos").innerHTML = pontos
+function perderXP(){
+    xp -= 5;
+    document.getElementById("pontos").innerText = "XP: " + xp;
 }
